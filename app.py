@@ -135,8 +135,7 @@ div[data-testid="stDataFrame"] {
 # ---------------------------------------------------------
 
 project_folder = Path(__file__).parent
-data_path = project_folder / "outputs" / "cleaned_fashion_reviews.csv"
-
+data_path = project_folder / "cleaned_fashion_reviews.csv"
 if not data_path.exists():
     st.error("Cleaned dataset not found!")
     st.info(
